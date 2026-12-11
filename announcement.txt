@@ -1,1 +1,1 @@
-auto (docs: add announcem)
+auto (docs: add announcement)
